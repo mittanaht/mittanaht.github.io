@@ -45,6 +45,17 @@ nav{
 .brand{color:var(--mint);letter-spacing:.2em;font-weight:700}
 .nav-links{display:flex;gap:28px;color:var(--muted)}
 .nav-links a:hover{color:var(--mint)}
+.language-switch{
+  border:1px solid rgba(143,255,224,.28);
+  padding:7px 10px;
+  color:var(--mint)!important;
+  letter-spacing:.12em;
+  transition:.2s;
+}
+.language-switch:hover{
+  background:rgba(143,255,224,.09);
+  border-color:var(--mint);
+}
 .hero{
   min-height:650px;display:grid;grid-template-columns:1.2fr .8fr;
   align-items:center;gap:50px;padding:80px 0 100px;
@@ -660,6 +671,7 @@ body.global-error-active .site{
 <nav>
   <a class="brand" href="#">NO.0606</a>
   <div class="nav-links">
+      <a class="language-switch" href="en.html">ENGLISH</a>
     <a href="#about">ABOUT</a>
     <a href="#obsessions">DIRECTORIES</a>
     <a href="#contact">PING</a>
